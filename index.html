@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Samarth Ballewar | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #1f2937;
+      color: white;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      padding: 50px;
+      background: linear-gradient(to right, #38bdf8, #6366f1);
+      color: white;
+      flex-wrap: wrap;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid white;
+    }
+
+    /* Sections */
+    section {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      border-bottom: 2px solid #eee;
+      transition: 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+
+    /* Highlight */
+    .highlight {
+      color: #6366f1;
+      font-weight: bold;
+    }
+
+    /* Flex */
+    .flex {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    /* Skills List */
+    ul li {
+      background: #e0f2fe;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table, th, td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: center;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 250px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    #hobbies img {
+      width: 280px;
+      height: auto;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      background: #6366f1;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1f2937;
+      color: white;
+      margin-top: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h3>Samarth</h3>
+    <div>
+      <a href="#summary">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <img src="./Images/profile.jpg.jpeg" alt="Profile">
+    <div>
+      <h1>Samarth Ballewar</h1>
+      <p>Canva Designer | Web Development & Python Learner | AI/ML Enthusiast</p>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <section id="summary">
+    <h2>About Me</h2>
+    <p>
+      I am a motivated learner with an interest in 
+      <span class="highlight">Web Development</span>, 
+      <span class="highlight">Python</span>, and 
+      <span class="highlight">AI/ML</span>. 
+      I also work as a Canva freelance designer and enjoy combining creativity with technology. 
+      I am continuously building my skills and exploring new opportunities in the tech field.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="flex">
+      <div class="box">
+        <h3>Delhi Public School, Bilaspur</h3>
+        <p>School Education</p>
+      </div>
+      <div class="box">
+        <h3>IIM Bangalore</h3>
+        <p>Digital Business and Entrepreneurship</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Table -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <table>
+      <tr>
+        <th>Skill</th>
+        <th>Level</th>
+      </tr>
+      <tr>
+        <td>Canva Design</td>
+        <td>Intermediate</td>
+      </tr>
+      <tr>
+        <td>HTML & CSS</td>
+        <td>Beginner</td>
+      </tr>
+      <tr>
+        <td>Python</td>
+        <td>Learning</td>
+      </tr>
+      <tr>
+        <td>AI/ML</td>
+        <td>Beginner</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <h3>Resume Website</h3>
+      <p>Created a personal portfolio website using HTML and CSS.</p>
+      <p><strong>Technologies:</strong> HTML, CSS</p>
+    </article>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>1 Gold, 1 Silver, and 2 Bronze medals in National Level Skating Tournaments</li>
+      <li>2-time State Champion in Skating</li>
+      <li>Verbal Mention in Model United Nations (MUN)</li>
+      <li>Best Decorative Committee Award</li>
+      <li>Participated in Chess Tournaments</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies with Images -->
+  <section id="hobbies">
+    <h2>Hobbies & Interests</h2>
+
+    <h3>Photography</h3>
+    <div class="gallery">
+      <img src="./Images/photo1.jpg - Copy.jpeg">
+      <img src="./Images/photo2.jpg - Copy.jpeg">
+    </div>
+
+    <h3>Creative Drawing</h3>
+    <div class="gallery">
+      <img src="./Images/drawing.jpg - Copy.jpeg">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <a href="#summary" class="btn">Back to Top</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Samarth Ballewar</p>
+    <p>Designed using HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
